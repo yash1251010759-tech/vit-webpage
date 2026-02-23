@@ -1,0 +1,14 @@
+body {
+    background-image: url("vitimage.png");
+    background-size: cover;
+    background-position: center;
+    text-align:left;
+    font-size: 25px;   /* ✅ add px */
+}
+
+h3{
+    font-size: 35px;   /* ✅ add px */
+}
+h4{
+    color: white;
+}
